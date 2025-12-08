@@ -46,7 +46,7 @@ const AppMain = () => {
     setTimerKey(prev => prev + 1);
   }, []);
 
-  usePageTimeout(handleNextPage, 600000, timerKey);
+  usePageTimeout(handleNextPage, 30000, timerKey);
 
   return (
     <SafeAreaView style={styles.safeArea}>
