@@ -197,7 +197,7 @@ const styles = StyleSheet.create({
   pageNumber: {
     textAlign: 'center',
     marginBottom: 20, 
-    olor: '#666',
+    color: '#666',
   },
 });
 
